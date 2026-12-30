@@ -41,13 +41,12 @@ Larger, independently developed projects are maintained in separate repositories
 | [Product Data Science](./Product-Data-Science/) | Product metrics, funnels, cohorts, retention, user behavior, and business decision-making. |
 | [Machine Learning](./Machine-Learning/) | Supervised and unsupervised learning, feature engineering, model evaluation, and error analysis. |
 | [Deep Learning](./Deep-Learning/) | Neural networks, computer vision, natural language processing, and model training. |
-| [Applied AI](./Applied-AI/) | Practical AI applications, language models, retrieval, evaluation, and AI system integration. |
 | [Agentic AI](./Agentic-AI/) | Agent design, tool use, planning, orchestration, evaluation, and human oversight. |
 | [Recommendation Systems](./Recommendation-Systems/) | Collaborative filtering, ranking, personalization, contextual bandits, and recommendation evaluation. |
 | [Quantitative Research](./Quantitative-Research/) | Statistical modeling, alternative data, time series, and research experiments. |
 | [Experimentation](./Experimentation/) | A/B testing, experimental design, causal inference, metrics, and decision-making. |
 | [Data Engineering](./Data-Engineering/) | Data pipelines, ETL, distributed processing, data modeling, and data quality. |
 | [Data Visualization](./Data-Visualization/) | Charts, dashboards, visual storytelling, and communicating analytical findings. |
-| [Forward Deployed Engineering](./Forward-Deployed-Engineering/) | Connecting technical systems to real-world user workflows through integration, prototyping, and deployment. |
+
 
 
