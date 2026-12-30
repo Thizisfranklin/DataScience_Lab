@@ -50,6 +50,4 @@ Larger, independently developed projects are maintained in separate repositories
 | [Data Visualization](./Data-Visualization/) | Charts, dashboards, visual storytelling, and communicating analytical findings. |
 | [Forward Deployed Engineering](./Forward-Deployed-Engineering/) | Connecting technical systems to real-world user workflows through integration, prototyping, and deployment. |
 
-## Learning Log
 
-See [LEARNING_LOG.md](./LEARNING_LOG.md) for progress, exercises, and reflections.
