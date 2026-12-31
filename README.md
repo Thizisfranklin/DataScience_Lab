@@ -46,7 +46,7 @@ Larger, independently developed projects are maintained in separate repositories
 | [Quantitative Research](./Quantitative-Research/) | Statistical modeling, alternative data, time series, and research experiments. |
 | [Experimentation](./Experimentation/) | A/B testing, experimental design, causal inference, metrics, and decision-making. |
 | [Data Engineering](./Data-Engineering/) | Data pipelines, ETL, distributed processing, data modeling, and data quality. |
-| [Data Visualization](./Data-Visualization/) | Charts, dashboards, visual storytelling, and communicating analytical findings. |
+| [Data Visualization](./Data-Visualization/) | Charts, dashboards, visual storytelling, and communicating analytical finding. |
 
 
 
